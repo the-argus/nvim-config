@@ -66,6 +66,7 @@ mini.move                          181 lines
 
 ## TODO
 
+- [ ] in markdown documents, if a line starts with `if` or `for`, the next line will be indented. gotta look into why that is
 - [ ] make it so that after pressing ESC while looking at a diff in deltaview, there is a button to go back to the previous diff view. right now I just have `<Leader>vv` which only displays the diff for the unstaged changes, which doesn't work if the diff I was just looking at was for a specific commit. another option here would be for the diff to be open-able from the `:DeltaMenu` from which it was originally opened, which I leave open at the bottom of my editor
 - [ ] make nvim-spider and nvim-various-textobjs consistent with the subword motion. I have `iM` and `aM` text objects from nvim-various-textobjs, but the motions `Mw`, `Me`, `Mb`, `Mge` are all from nvim-spider. one small behavioral difference is that using nvim-spider to  jump around, `abc123` is considered two subwords, but deleting it with `diM` would result in deleting the entire thing, since nvim-various-textobjs considers that one subword.
 - [ ] set up dot repeat for leap, probably do a small lua reimplementation of tpope/vim-repeat
